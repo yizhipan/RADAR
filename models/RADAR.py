@@ -13,7 +13,7 @@ from lightning_tools.optim import config_optimizer
 from peft import get_peft_model, LoraConfig, TaskType
 import torch.nn.functional as F
 
-class R2GenGPT(pl.LightningModule):
+class RADAR(pl.LightningModule):
     
     def clean_report(self, report):
 
